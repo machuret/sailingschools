@@ -5,8 +5,10 @@ import AustraliaChart from '@/components/AustraliaChart';
 import PointsOfSail from '@/components/PointsOfSail';
 import { mapMarkers, mapRegions } from '@/lib/geo';
 import Image from 'next/image';
-import SchoolLogoRail from '@/components/SchoolLogoRail';
+import SchoolDirectoryGrid from '@/components/SchoolDirectoryGrid';
 import { inDepthArticles } from '@/lib/in-depth';
+
+const homepageInterviews = inDepthArticles.filter(({ slug }) => slug !== 'adventure-sailing');
 
 export default function HomePage() {
   return (
@@ -138,13 +140,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      <SchoolLogoRail />
+      <SchoolDirectoryGrid limit={6} />
 
       <section className="sec in-depth-feature">
         <div className="wrap">
           <div className="sec-head"><div><span className="kicker">Meet the schools · In depth</span><h2 className="h2">Featured Schools</h2><p className="copy">Meet the people behind the training through our interviews and in-depth school profiles.</p></div><Link className="pill pill-sky" href="/in-depth/">Meet the featured schools</Link></div>
           <div className="cards pair featured-school-cards">
-            {inDepthArticles.map((feature) => <article className="ccard" key={feature.slug}>
+            {homepageInterviews.map((feature) => <article className="ccard" key={feature.slug}>
               <div className="photo"><Image src={feature.heroImage ?? feature.portrait} alt={`${feature.schoolName} sailing training`} fill sizes="(max-width: 800px) 100vw, 50vw" /><span className="badge">Featured school</span></div>
               <a className="featured-school-logo" href={feature.schoolUrl} target="_blank" rel="noopener noreferrer"><Image src={feature.logo} alt={`${feature.schoolName} website`} width={feature.logoWidth ?? 1038} height={feature.logoHeight ?? 273} /></a>
               <h3 className="h3">{feature.title}</h3><p>{feature.description}</p><blockquote>“{feature.pullQuote}”</blockquote>

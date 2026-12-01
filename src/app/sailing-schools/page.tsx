@@ -8,7 +8,7 @@ import AustraliaChart from '@/components/AustraliaChart';
 import { states } from '@/lib/states';
 import { mapMarkers, mapRegions } from '@/lib/geo';
 import { cities } from '@/lib/cities';
-import SchoolLogoRail from '@/components/SchoolLogoRail';
+import SchoolDirectoryGrid from '@/components/SchoolDirectoryGrid';
 
 export const metadata: Metadata = {
   title: 'Sailing Schools Australia | Directory by State',
@@ -49,7 +49,7 @@ export default async function SchoolsIndexPage() {
         </div>
       </section>
 
-      <SchoolLogoRail />
+      <SchoolDirectoryGrid />
 
       <section className="sec">
         <div className="wrap">
