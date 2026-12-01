@@ -68,6 +68,15 @@ export default function HomePage() {
 
       <section className="welcome-audio" aria-labelledby="welcome-audio-title">
         <div className="wrap">
+          <a className="welcome-banner" href="https://www.mainstaysailing.com.au/">
+            <Image
+              src="/assets/mainstay-whitsundays-banner.webp"
+              alt="Learn to sail in the Whitsundays with Mainstay Sailing"
+              width={2172}
+              height={724}
+              sizes="(min-width: 1280px) 1184px, (min-width: 1200px) calc(100vw - 96px), (min-width: 500px) 92vw, calc(100vw - 40px)"
+            />
+          </a>
           <div className="welcome-audio-card">
             <div className="welcome-audio-heading">
               <span className="welcome-audio-icon" aria-hidden="true"><i className="ph-duotone ph-headphones" /></span>
