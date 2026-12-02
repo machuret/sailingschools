@@ -3,6 +3,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import JsonLd from '@/components/JsonLd';
 import Link from 'next/link';
 import { itemList, webPage } from '@/lib/schema';
+import { getCourseSchoolOfferings } from '@/lib/course-school-offerings';
 import CourseFinder from './CourseFinder';
 
 export const metadata: Metadata = {
@@ -42,7 +43,7 @@ export default function FindCoursePage() {
           </div>
         </div>
       </section>
-      <CourseFinder />
+      <CourseFinder offerings={getCourseSchoolOfferings()} />
 
       <section className="sec">
         <div className="wrap split top">

@@ -302,17 +302,31 @@ export default function HomePage() {
               </Link>
               <Link className="row" href="/sailing-schools/victoria/">
                 <div>
-                  <h3>Victoria &amp; Western Australia</h3>
-                  <p>Melbourne and Port Phillip; Perth, Fremantle and Geographe Bay</p>
+                  <h3>Victoria</h3>
+                  <p>Melbourne and Port Phillip</p>
+                </div>
+                <span className="arrow" aria-hidden="true"><i className="ph-duotone ph-caret-right" /></span>
+              </Link>
+              <Link className="row" href="/sailing-schools/western-australia/">
+                <div>
+                  <h3>Western Australia</h3>
+                  <p>Perth, Fremantle and Geographe Bay</p>
                 </div>
                 <span className="arrow">
                   <i className="ph-duotone ph-caret-right" />
                 </span>
               </Link>
+              <Link className="row" href="/sailing-schools/south-australia/">
+                <div>
+                  <h3>South Australia</h3>
+                  <p>Adelaide and Gulf St Vincent</p>
+                </div>
+                <span className="arrow" aria-hidden="true"><i className="ph-duotone ph-caret-right" /></span>
+              </Link>
               <Link className="row" href="/sailing-schools/tasmania/">
                 <div>
-                  <h3>South Australia &amp; Tasmania</h3>
-                  <p>Adelaide and Gulf St Vincent; Hobart and the Derwent</p>
+                  <h3>Tasmania</h3>
+                  <p>Hobart and the Derwent</p>
                 </div>
                 <span className="arrow">
                   <i className="ph-duotone ph-caret-right" />

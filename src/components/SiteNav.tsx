@@ -57,8 +57,8 @@ export default function SiteNav() {
             <Link className="hide-l" href="/about/">
               About us
             </Link>
-            <Link className="hide-m" href="/find-a-course/" aria-label="Search">
-              <i className="ph-duotone ph-magnifying-glass" />
+            <Link className="hide-m" href="/find-a-course/" aria-label="Course finder" title="Course finder">
+              <i className="ph-duotone ph-compass" aria-hidden="true" />
             </Link>
             <ThemeToggle />
             <Link className="pill pill-sky" href="/find-a-course/">

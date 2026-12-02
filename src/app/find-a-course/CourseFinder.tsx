@@ -1,8 +1,9 @@
 'use client';
 
 import Link from 'next/link';
-import { useState } from 'react';
-import { states } from '@/lib/states';
+import { useEffect, useRef, useState } from 'react';
+import type { CourseSchoolOffering } from '@/lib/course-school-offerings';
+import CourseSchoolMatches from './CourseSchoolMatches';
 
 /**
  * The course finder.
@@ -218,11 +219,19 @@ function CourseList({ courses }: { courses: Course[] }) {
   );
 }
 
-export default function CourseFinder() {
+export default function CourseFinder({ offerings }: { offerings: CourseSchoolOffering[] }) {
   const [step, setStep] = useState(0);
   const [q1, setQ1] = useState<Experience | null>(null);
   const [q2, setQ2] = useState<Boat | null>(null);
   const [q3, setQ3] = useState<Goal | null>(null);
+  const stepHeading = useRef<HTMLHeadingElement>(null);
+  const previousStep = useRef(step);
+
+  useEffect(() => {
+    if (previousStep.current === step) return;
+    previousStep.current = step;
+    stepHeading.current?.focus();
+  }, [step]);
 
   const done = q1 !== null && q2 !== null && q3 !== null && step >= 3;
 
@@ -234,6 +243,12 @@ export default function CourseFinder() {
   };
 
   if (done) {
+    const startingCourses = START[q1][q2];
+    const nextCourses = NEXT[q3];
+    const schoolCourses = [...startingCourses, ...nextCourses].filter(({ href }, index, courses) =>
+      /^\/(courses|rya|iyt|asa|australian-sailing)\//.test(href) &&
+      courses.findIndex((course) => course.href === href) === index,
+    );
     const headline =
       q1 === 'never'
         ? `Learn ${BOAT_PHRASE[q2]}, then ${GOAL_PHRASE[q3]}.`
@@ -262,30 +277,21 @@ export default function CourseFinder() {
             </div>
 
             <span className="kicker">Your starting point</span>
-            <h2 className="h2">{headline}</h2>
+            <h2 className="h2 fx-step-heading" ref={stepHeading} tabIndex={-1}>{headline}</h2>
             <p className="copy">{BODY[q1]}</p>
 
             <div className="fx-cols">
               <div>
                 <h3 className="fx-h">Start with one of</h3>
-                <CourseList courses={START[q1][q2]} />
+                <CourseList courses={startingCourses} />
               </div>
               <div>
                 <h3 className="fx-h">Then, toward your goal</h3>
-                <CourseList courses={NEXT[q3]} />
+                <CourseList courses={nextCourses} />
               </div>
             </div>
 
-            <h3 className="fx-h" style={{ marginTop: 42 }}>
-              Now find a school
-            </h3>
-            <div className="chain">
-              {states.map((s) => (
-                <Link className="tag tag-sky" href={`/sailing-schools/${s.key}/`} key={s.key}>
-                  {s.name}
-                </Link>
-              ))}
-            </div>
+            <CourseSchoolMatches courses={schoolCourses} offerings={offerings} />
 
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 34 }}>
               <Link className="pill pill-orange" href="/sailing-schools/">
@@ -331,7 +337,7 @@ export default function CourseFinder() {
             )}
           </div>
 
-          <h2 className="fx-q">{current.q}</h2>
+          <h2 className="fx-q fx-step-heading" ref={stepHeading} tabIndex={-1}>{current.q}</h2>
 
           <div className="fx-opts" key={step}>
             {step === 0 &&

@@ -493,7 +493,8 @@ main { animation: page-in 260ms var(--ease) both; }
 .fx-q { margin-top: 24px; font-size: clamp(1.75rem, 3.4vw, 2.75rem); line-height: 1.1;
   letter-spacing: var(--tr-h2); color: var(--navy); font-weight: 700; text-wrap: balance; }
 
-.fx-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 34px;
+.fx-step-heading:focus { outline: none; box-shadow: none; }
+.fx-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 14px; margin-top: 34px;
   animation: fx-in 300ms var(--ease) both; }
 @keyframes fx-in { from { opacity: 0; transform: translateY(10px); } }
 .fx-opt { text-align: left; border: 1.5px solid var(--line); background: var(--surface); border-radius: var(--r);
@@ -524,8 +525,18 @@ main { animation: page-in 260ms var(--ease) both; }
 .fx-list a { font-weight: 600; color: var(--navy); }
 .fx-list a:hover { color: var(--orange-2); }
 .fx-list span { font-size: var(--fs-small); color: var(--muted); }
+.fx-school-matches { margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--line); }
+.fx-school-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+.fx-school-filters label { display: grid; min-width: 0; gap: 6px; font-weight: 700; }
+.fx-school-filters select { width: 100%; min-width: 0; min-height: 48px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--navy); font: inherit; font-weight: 500; }
+.fx-school-status { margin-top: 14px; }
+.fx-school-results { margin-top: 8px; }
+.fx-school-results a:last-child { width: fit-content; font-size: var(--fs-small); text-decoration: underline; text-underline-offset: 3px; }
 
-@media (max-width: 720px) { .fx-cols { grid-template-columns: 1fr; gap: 28px; } }
+@media (max-width: 720px) {
+  .fx-cols { grid-template-columns: 1fr; gap: 28px; }
+  .fx-school-filters { grid-template-columns: 1fr; }
+}
 @media (prefers-reduced-motion: reduce) { .fx-opts, .fx-result { animation: none; } }
 
 /* qa — a short question-and-answer run inside a long-form guide */
