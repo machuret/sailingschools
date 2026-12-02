@@ -95,6 +95,20 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="sec in-depth-feature">
+        <div className="wrap">
+          <div className="sec-head"><div><span className="kicker">Meet the schools · In depth</span><h2 className="h2">Featured Schools</h2><p className="copy">Meet the people behind the training through our interviews and in-depth school profiles.</p></div><Link className="pill pill-sky" href="/in-depth/">Meet the featured schools</Link></div>
+          <div className="cards pair featured-school-cards">
+            {homepageInterviews.map((feature) => <article className="ccard" key={feature.slug}>
+              <div className="photo"><Image src={feature.heroImage ?? feature.portrait} alt={`${feature.schoolName} sailing training`} fill sizes="(max-width: 800px) 100vw, 50vw" /><span className="badge">Featured school</span></div>
+              <a className="featured-school-logo" href={feature.schoolUrl} target="_blank" rel="noopener noreferrer"><Image src={feature.logo} alt={`${feature.schoolName} website`} width={feature.logoWidth ?? 1038} height={feature.logoHeight ?? 273} /></a>
+              <h3 className="h3">{feature.title}</h3><p>{feature.description}</p><blockquote>“{feature.pullQuote}”</blockquote>
+              <div className="foot"><Link className="pill pill-orange" href={`/in-depth/${feature.slug}/`}>Read the in-depth article</Link><Link className="school-link" href={`/schools/${feature.schoolSlug}/`}>School profile →</Link></div>
+            </article>)}
+          </div>
+        </div>
+      </section>
+
       <section className="sec">
         <div className="wrap">
           <div className="sec-head">
@@ -141,20 +155,6 @@ export default function HomePage() {
       </section>
 
       <SchoolDirectoryGrid limit={6} />
-
-      <section className="sec in-depth-feature">
-        <div className="wrap">
-          <div className="sec-head"><div><span className="kicker">Meet the schools · In depth</span><h2 className="h2">Featured Schools</h2><p className="copy">Meet the people behind the training through our interviews and in-depth school profiles.</p></div><Link className="pill pill-sky" href="/in-depth/">Meet the featured schools</Link></div>
-          <div className="cards pair featured-school-cards">
-            {homepageInterviews.map((feature) => <article className="ccard" key={feature.slug}>
-              <div className="photo"><Image src={feature.heroImage ?? feature.portrait} alt={`${feature.schoolName} sailing training`} fill sizes="(max-width: 800px) 100vw, 50vw" /><span className="badge">Featured school</span></div>
-              <a className="featured-school-logo" href={feature.schoolUrl} target="_blank" rel="noopener noreferrer"><Image src={feature.logo} alt={`${feature.schoolName} website`} width={feature.logoWidth ?? 1038} height={feature.logoHeight ?? 273} /></a>
-              <h3 className="h3">{feature.title}</h3><p>{feature.description}</p><blockquote>“{feature.pullQuote}”</blockquote>
-              <div className="foot"><Link className="pill pill-orange" href={`/in-depth/${feature.slug}/`}>Read the in-depth article</Link><Link className="school-link" href={`/schools/${feature.schoolSlug}/`}>School profile →</Link></div>
-            </article>)}
-          </div>
-        </div>
-      </section>
 
       <section className="sec editorial-feature">
         <div className="wrap split top">
