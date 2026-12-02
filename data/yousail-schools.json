@@ -1,37 +1,10 @@
 {
   "_meta": {
     "source": "https://yousail.com.au/api/content-platform/v1/sites/sailingschools",
-    "syncedAt": "2026-11-28T16:50:55.560Z",
+    "syncedAt": "2026-12-02T02:02:24.883Z",
     "total": 20
   },
   "schools": [
-    {
-      "sourceSlug": "adventure-sailing",
-      "sourceUrl": "https://yousail.com.au/directory/adventure-sailing",
-      "sourceUpdatedAt": "2026-11-27T06:40:28.746139+00:00",
-      "name": "Adventure Sailing",
-      "featured": true,
-      "state": "western-australia",
-      "region": "Geographe",
-      "website": "https://www.adventuresailing.com.au/",
-      "phone": "0428372931",
-      "email": "hello@adventuresailing.com.au",
-      "logo": "https://yousail.com.au/api/directory/image/4b37d6ef-2410-4027-9a36-46ba6729633a?v=1795761629",
-      "featureImage": "https://yousail.com.au/api/editorial-images/16fbf95e-5b3b-44a2-a9f3-75cc1f07db80?v=1788593203",
-      "checked": "2026-09-18T14:59:03.78641+00:00",
-      "freshness": "current",
-      "services": [
-        "Sailing charter company",
-        "Sailing academy / training"
-      ],
-      "operatingScope": "hybrid",
-      "editorial": {
-        "description": "## Learn more about Adventure Sailing\n\nAdventure Sailing brings an adventurous, hands-on spirit to maritime training from Port Geographe near Busselton. Its welcoming instructors work with everyone from first-time crew and young sailors to future commercial mariners, with liveaboard catamaran experiences and the Western Australian coast adding real-world depth to every lesson.\n\n## What we love\n\nThe breadth is exceptional. A student can discover sailing, build recognised Australian Sailing skills, spend several days learning aboard a cruising catamaran or begin a serious commercial pathway without leaving the same training community. We also love the deliberate welcome extended to young sailors and women through programs designed around confidence, participation and shared adventure.\n\n## What you will love\n\nYou will love learning through action rather than observation. Port Geographe and the surrounding coast give students room to practise sail handling, helming, navigation and onboard routines in the conditions where those skills will eventually be used. The school also makes progression easy to imagine: a first weekend can lead naturally to liveaboard cruising, a Recreational Skipper's Ticket, marine radio competence or professional maritime study.\n\n## Ideal for\n\n### First-time sailors who want an active beginning\n\nThis is a strong choice if you want your first experience to feel substantial but not intimidating. Start Crewing and Start Helming introduce the language, safety habits and teamwork of sailing while giving students genuine jobs aboard, so confidence grows from successfully doing rather than simply listening.\n\n### Families, teenagers and women seeking a supportive pathway\n\nYouth adventures and She Sails experiences create an environment where learners can build independence without feeling they must already belong to the sailing world. The social, liveaboard and expedition elements are especially valuable for students motivated by connection and adventure as much as certification.\n\n### Future cruisers and commercial mariners\n\nIYT liveaboard catamaran programs suit people preparing for independent chartering, while Coxswain, Master, Marine Engine Driver and General Purpose Hand pathways serve those considering work on the water. It is rare to find recreational and commercial ambitions supported so naturally in one regional school.\n\n## Type of sailing and training\n\nAustralian Sailing keelboat training; youth sailing; women-only sailing; liveaboard catamaran cruising; bareboat preparation; recreational powerboat licensing; marine radio; commercial maritime training.\n\n## Our verdict\n\nAdventure Sailing is ideal when learning is part of a bigger plan. Come for a first qualification and you may leave with the skills, crew network and ambition for a much larger adventure.",
-        "seoTitle": "Adventure Sailing | Sailing Schools Australia",
-        "seoDescription": "Adventure Sailing brings an adventurous, hands-on spirit to maritime training from Port Geographe near Busselton. Its welcoming instructors work with everyone from first-time crew and young sailors to future commercial mariners, with liveaboard catamaran experiences and the Western Australian coast ",
-        "buyingGuide": "Adventure Sailing is ideal when learning is part of a bigger plan. Come for a first qualification and you may leave with the skills, crew network and ambition for a much larger adventure."
-      }
-    },
     {
       "sourceSlug": "flying-fish-sailing",
       "sourceUrl": "https://yousail.com.au/directory/flying-fish-sailing",
@@ -82,6 +55,33 @@
         "seoTitle": "Mainstay Sailing | Sailing Schools Australia",
         "seoDescription": "Mainstay Sailing turns the Whitsundays into an immersive liveaboard RYA classroom. Operating from Coral Sea Marina, the school teaches steering, navigation, anchoring, sail handling and teamwork through the real daily rhythm of cruising rather than a collection of disconnected exercises.",
         "buyingGuide": "Mainstay pairs rigorous international training with a voyage students will remember. It is one of the most natural ways to turn a qualification into lived cruising competence."
+      }
+    },
+    {
+      "sourceSlug": "adventure-sailing",
+      "sourceUrl": "https://yousail.com.au/directory/adventure-sailing",
+      "sourceUpdatedAt": "2026-12-02T02:01:56.577678+00:00",
+      "name": "Adventure Sailing",
+      "featured": true,
+      "state": "western-australia",
+      "region": "Geographe",
+      "website": "https://www.adventuresailing.com.au/",
+      "phone": "0428372931",
+      "email": "hello@adventuresailing.com.au",
+      "logo": "https://yousail.com.au/api/directory/image/4b37d6ef-2410-4027-9a36-46ba6729633a?v=1795761629",
+      "featureImage": "https://yousail.com.au/api/editorial-images/16fbf95e-5b3b-44a2-a9f3-75cc1f07db80?v=1788593203",
+      "checked": "2026-09-18T14:59:03.78641+00:00",
+      "freshness": "current",
+      "services": [
+        "Sailing charter company",
+        "Sailing academy / training"
+      ],
+      "operatingScope": "hybrid",
+      "editorial": {
+        "description": "## Learn more about Adventure Sailing\n\nAdventure Sailing brings an adventurous, hands-on spirit to maritime training from Port Geographe near Busselton. Its welcoming instructors work with everyone from first-time crew and young sailors to future commercial mariners, with liveaboard catamaran experiences and the Western Australian coast adding real-world depth to every lesson.\n\n## What we love\n\nThe breadth is exceptional. A student can discover sailing, build recognised Australian Sailing skills, spend several days learning aboard a cruising catamaran or begin a serious commercial pathway without leaving the same training community. We also love the deliberate welcome extended to young sailors and women through programs designed around confidence, participation and shared adventure.\n\n## What you will love\n\nYou will love learning through action rather than observation. Port Geographe and the surrounding coast give students room to practise sail handling, helming, navigation and onboard routines in the conditions where those skills will eventually be used. The school also makes progression easy to imagine: a first weekend can lead naturally to liveaboard cruising, a Recreational Skipper's Ticket, marine radio competence or professional maritime study.\n\n## Ideal for\n\n### First-time sailors who want an active beginning\n\nThis is a strong choice if you want your first experience to feel substantial but not intimidating. Start Crewing and Start Helming introduce the language, safety habits and teamwork of sailing while giving students genuine jobs aboard, so confidence grows from successfully doing rather than simply listening.\n\n### Families, teenagers and women seeking a supportive pathway\n\nYouth adventures and She Sails experiences create an environment where learners can build independence without feeling they must already belong to the sailing world. The social, liveaboard and expedition elements are especially valuable for students motivated by connection and adventure as much as certification.\n\n### Future cruisers and commercial mariners\n\nIYT liveaboard catamaran programs suit people preparing for independent chartering, while Coxswain, Master, Marine Engine Driver and General Purpose Hand pathways serve those considering work on the water. It is rare to find recreational and commercial ambitions supported so naturally in one regional school.\n\n## Type of sailing and training\n\nAustralian Sailing keelboat training; youth sailing; women-only sailing; liveaboard catamaran cruising; bareboat preparation; recreational powerboat licensing; marine radio; commercial maritime training.\n\n## Our verdict\n\nAdventure Sailing is ideal when learning is part of a bigger plan. Come for a first qualification and you may leave with the skills, crew network and ambition for a much larger adventure.",
+        "seoTitle": "Adventure Sailing | Sailing Schools Australia",
+        "seoDescription": "Adventure Sailing brings an adventurous, hands-on spirit to maritime training from Port Geographe near Busselton. Its welcoming instructors work with everyone from first-time crew and young sailors to future commercial mariners, with liveaboard catamaran experiences and the Western Australian coast ",
+        "buyingGuide": "Adventure Sailing is ideal when learning is part of a bigger plan. Come for a first qualification and you may leave with the skills, crew network and ambition for a much larger adventure."
       }
     },
     {
