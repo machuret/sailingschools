@@ -1,8 +1,8 @@
 {
   "_meta": {
     "source": "https://yousail.com.au/api/content-platform/v1/sites/sailingschools",
-    "syncedAt": "2026-12-05T16:50:59.775Z",
-    "total": 20
+    "syncedAt": "2026-12-19T16:51:14.816Z",
+    "total": 19
   },
   "schools": [
     {
@@ -415,33 +415,6 @@
         "seoTitle": "Sunshine Sailing Australia | Sailing Schools Australia",
         "seoDescription": "Sunshine Sailing Australia gives Queensland learners the unusual advantage of choosing between RYA and American Sailing pathways. Training from Mooloolaba extends across the Sunshine Coast, Moreton Bay and the Whitsundays, with keelboats, monohulls and catamarans available to match different cruisin",
         "buyingGuide": "Sunshine Sailing Australia is ideal for students with a clear cruising dream who want the qualification, boat and training ground chosen to support it."
-      }
-    },
-    {
-      "sourceSlug": "sydney-by-sail",
-      "sourceUrl": "https://yousail.com.au/directory/sydney-by-sail",
-      "sourceUpdatedAt": "2026-11-27T06:42:12.166078+00:00",
-      "name": "Sydney By Sail",
-      "featured": false,
-      "state": "new-south-wales",
-      "region": "Sydney",
-      "website": "https://sydneybysail.com/",
-      "phone": "02 9280 1110",
-      "email": "info@sydneybysail.com",
-      "logo": "https://yousail.com.au/api/directory/image/b09551aa-4fe8-4fe5-8c75-0c226a207dcb?v=1795761732",
-      "checked": "2026-09-18T15:36:05.224497+00:00",
-      "freshness": "due_soon",
-      "services": [
-        "Sailing charter company",
-        "Charter booking agency",
-        "Sailing academy / training"
-      ],
-      "operatingScope": "local",
-      "editorial": {
-        "description": "## Learn more about Sydney By Sail\n\nSydney By Sail offers structured, internationally recognised training that begins in the centre of Sydney and can progress into coastal passages, liveaboard experience, independent chartering and yacht racing. Operating from Darling Harbour since 1995, the school teaches aboard a modern fleet and supports complete beginners, developing crew and aspiring bareboat skippers.\n\n## What we love\n\nWe love that the pathway feels purposeful. Students first learn how to contribute safely as crew, then add night sailing, radio, navigation and command skills before progressing towards bareboat responsibility. Sydney Harbour is more than an attractive backdrop: its traffic, channels and changing wind give learners a rich environment in which to develop awareness.\n\n## What you will love\n\nYou will love being involved from the beginning. Training prioritises time steering, handling lines and sails, participating in manoeuvres and understanding the decisions behind them. Mile builders, regattas, charters and yacht-share opportunities also give graduates practical ways to keep sailing after the formal course is complete.\n\n## Ideal for\n\n### Complete beginners wanting a genuine introduction\n\nThe introductory program goes beyond sightseeing. Over two days, students learn how a yacht is prepared, how the crew communicates, how sails are handled and how safety, weather, navigation and collision rules influence a day on the harbour. It provides enough depth to decide whether sailing should become a serious pursuit.\n\n### Couples and friends preparing to charter\n\nA capable charter team needs shared knowledge rather than one confident person carrying every responsibility. Training together lets future crew practise communication, divide roles and identify weaknesses in docking, navigation or sail handling while an instructor is still available.\n\n### Developing skippers who need miles and judgement\n\nCertificates do not automatically create command confidence. Liveaboard passages, night sailing and mile-building opportunities expose students to watchkeeping, changing conditions and sustained decision-making before they take full responsibility for an unfamiliar yacht.\n\n## Type of sailing and training\n\nPractical keelboat sailing; cruising-yacht training; Sydney Harbour navigation; night sailing; IYT crew and bareboat pathways; coastal passage-making; liveaboard experience; mile building and yacht racing.\n\n## Our verdict\n\nSydney By Sail is strongest for people who want more than an isolated beginner course. It provides an exciting entry point, a recognised pathway and several realistic ways to make sailing part of life after qualification.",
-        "seoTitle": "Sydney By Sail | Sailing Schools Australia",
-        "seoDescription": "Sydney By Sail offers structured, internationally recognised training that begins in the centre of Sydney and can progress into coastal passages, liveaboard experience, independent chartering and yacht racing. Operating from Darling Harbour since 1995, the school teaches aboard a modern fleet and su",
-        "buyingGuide": "Sydney By Sail is strongest for people who want more than an isolated beginner course. It provides an exciting entry point, a recognised pathway and several realistic ways to make sailing part of life after qualification."
       }
     },
     {
